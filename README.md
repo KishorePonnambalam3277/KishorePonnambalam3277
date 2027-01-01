@@ -1,9 +1,9 @@
 
 <!-- PROFILE AVATAR -->
 <p align="center">
-  <img src="programing.jpg"
-       width="180"
-       alt="Kishore Avatar"/>
+  <img src="github%20hero%20img.png"
+       width="100%"
+       alt="Kishore Ponnambalam - Developer Header"/>
 </p>
 
 <h1 align="center">Hey there, I'm Kishore Ponnambalam 👋</h1>
