@@ -6,11 +6,7 @@
        alt="Kishore Ponnambalam - Developer Header"/>
 </p>
 
-<h1 align="center">Hey there, I'm Kishore Ponnambalam 👋</h1>
 
-<h3 align="center">
-  AI & Full Stack Developer | CSE Student
-</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kishore-ponnambalam-0a7b05384/">
