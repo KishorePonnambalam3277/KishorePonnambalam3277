@@ -1,228 +1,110 @@
 
-<!-- ===================================================== -->
-<!--              KISHORE PONNAMBALAM                      -->
-<!--              GITHUB PROFILE README                    -->
-<!-- ===================================================== -->
-
-<!-- NEON HEADER -->
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,35:172554,70:123D42,100:00E5A8&height=220&section=header&text=KISHORE%20PONNAMBALAM&fontSize=35&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=58&animation=fadeIn"/>
-
-<a href="https://github.com/KishorePonnambalam3277">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=39E6A5&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Reality;Exploring+AI+%26+Machine+Learning;Full+Stack+Development;Learning+%7C+Building+%7C+Growing" alt="Typing SVG"/>
-</a>
-
-<p>
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Full%20Stack-00E5A8?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-7952B3?style=for-the-badge"/>
-</p>
-
+  <img src="assets/pixel-hero.png" width="100%" alt="Pixel-art developer hero banner" />
+  <h1>Hey there! I'm Kishore Ponnambalam 👋</h1>
+  <h3>AI &amp; Full Stack Developer · Computer Science Student</h3>
+  <p>Building, learning and exploring the world of technology.</p>
+  <a href="https://github.com/KishorePonnambalam3277"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </div>
 
 ---
 
-<!-- ABOUT ME -->
+## 🟢 About Me
 
-## <img src="https://img.shields.io/badge/ABOUT%20ME-00E5A8?style=flat-square"/> 
+I'm a Computer Science and Engineering student at **Chennai Institute of Technology**, interested in software development, AI/ML and building meaningful technology solutions.
 
-<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+- 🎓 Computer Science and Engineering student.
+- 💻 Interested in software development and AI/ML.
+- 🧠 Practising Data Structures and Algorithms.
+- 🤖 Exploring Robotics, Blockchain and Cloud Computing.
+- 🏆 LeetCode rating: **1704** *(previously shared; update if it has changed)*.
+- ⚡ **300+** coding problems solved *(previously shared; update if it has changed)*.
+- 🤝 Interested in hackathons and collaborative projects.
 
-Hey there! I'm **Kishore Ponnambalam** 👋
-
-🎓 Computer Science and Engineering student at **Chennai Institute of Technology**.
-
-💻 Interested in building meaningful software solutions and exploring emerging technologies.
-
-- 🔭 Working on software development projects.
-- 🌱 Exploring Artificial Intelligence and Machine Learning.
-- 🧠 Practicing Data Structures and Algorithms.
-- 🤖 Interested in Robotics, Blockchain and Cloud Computing.
-- 🏆 LeetCode Rating: **1704**
-- ⚡ Solved **300+ coding problems**.
-- 🤝 Interested in hackathons, teamwork and open-source collaboration.
-
-<br clear="right"/>
-
----
-
-<!-- TECH STACK -->
-
-## <img src="https://img.shields.io/badge/TECH%20STACK-7952B3?style=flat-square"/>
-
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=java,cpp,python&theme=dark"/>
-
-### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=spring,postgres,mysql&theme=dark"/>
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark"/>
-
-</div>
-
----
-
-<!-- PROJECTS -->
-
-## <img src="https://img.shields.io/badge/FEATURED%20PROJECTS-00BFFF?style=flat-square"/>
+## ⚡ Right Now
 
 <table>
-<tr>
-<td width="50%">
-
-### 🩸 Blood Coordination Platform
-
-A platform designed to connect blood donors, recipients, hospitals and blood banks.
-
-**Focus Areas**
-- Role-based access control
-- Donor and recipient coordination
-- Blood request management
-- Secure authentication
-
-**Tech:** Java, Spring Boot, PostgreSQL
-
-</td>
-<td width="50%">
-
-### 🧠 Multilingual Stress Analyser
-
-A multilingual text-based stress analysis project focusing on Tamil and Tanglish data.
-
-**Focus Areas**
-- Text preprocessing
-- Tamil and Tanglish datasets
-- Stress / non-stress classification
-- Language processing
-
-**Domain:** AI / Machine Learning
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### ⚽ Turf Hub
-
-A web-based turf tournament management platform.
-
-**Focus Areas**
-- Tournament management
-- Team registration
-- Fixture management
-- Match result approval
-- Standings management
-
-**Planned Stack:** React, TypeScript, FastAPI, PostgreSQL
-
-</td>
-<td width="50%">
-
-### 💻 Problem Solving
-
-Consistent practice in programming and algorithmic problem-solving.
-
-**Focus Areas**
-- Data Structures
-- Algorithms
-- Problem-solving patterns
-- Competitive programming
-
-**Platform:** LeetCode
-
-</td>
-</tr>
+  <tr>
+    <td width="33%"><h3>📚 Learning</h3>Data Structures &amp; Algorithms<br/>Problem solving</td>
+    <td width="33%"><h3>💻 Building</h3>Software projects<br/>Web applications</td>
+    <td width="33%"><h3>🚀 Exploring</h3>AI/ML<br/>Robotics &amp; Cloud</td>
+  </tr>
 </table>
 
----
+## 🚀 Selected Work
 
-<!-- GITHUB STATISTICS -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🩸 Blood Coordination Platform</h3>
+      A platform concept to connect blood donors, recipients, hospitals and blood banks.
+      <br/><br/><b>Focus:</b> donor coordination, blood requests and user roles.
+      <br/><br/><a href="PROJECT_REPO_URL_1">View repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Multilingual Stress Analyser</h3>
+      A text-based stress analysis project focused on Tamil and Tanglish text.
+      <br/><br/><b>Focus:</b> text preprocessing and stress classification.
+      <br/><br/><a href="PROJECT_REPO_URL_2">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚽ Turf Hub</h3>
+      A web-based turf tournament management platform.
+      <br/><br/><b>Focus:</b> team registration, fixtures, results and standings.
+      <br/><br/><a href="PROJECT_REPO_URL_3">View repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💻 Problem Solving</h3>
+      Programming and algorithm practice through coding challenges.
+      <br/><br/><b>Focus:</b> Data Structures, Algorithms and problem-solving patterns.
+      <br/><br/><a href="https://leetcode.com/">LeetCode →</a>
+    </td>
+  </tr>
+</table>
 
-## <img src="https://img.shields.io/badge/GITHUB%20STATISTICS-39E6A5?style=flat-square"/>
+## 🛠️ Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+</p>
+
+## 📊 GitHub Statistics
 
 <div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KishorePonnambalam3277&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KishorePonnambalam3277&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <br/>
+  <img width="80%" src="https://streak-stats.demolab.com?user=KishorePonnambalam3277&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=KishorePonnambalam3277&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=39E6A5&icon_color=00BFFF&text_color=FFFFFF&rank_icon=github" />
+## 🌱 Interests
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KishorePonnambalam3277&layout=compact&hide_border=true&bg_color=0D1117&title_color=39E6A5&text_color=FFFFFF&langs_count=8"/>
+- Artificial Intelligence &amp; Machine Learning
+- Full Stack Development
+- Robotics
+- Blockchain
+- Cloud Computing
+- Competitive Programming
 
-<br/><br/>
+## 🤝 Let's Talk
 
-<img width="70%" src="https://streak-stats.demolab.com?user=KishorePonnambalam3277&theme=dark&hide_border=true&background=0D1117&ring=39E6A5&fire=FFB86C&currStreakLabel=39E6A5"/>
-
-<br/><br/>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=KishorePonnambalam3277&bg_color=0D1117&color=39E6A5&line=00BFFF&point=FFFFFF&area=true&hide_border=true"/>
-
+<div align="center">
+  <img src="assets/pixel-footer.png" width="100%" alt="Pixel-art developer footer" />
+  <p>
+    <a href="https://github.com/KishorePonnambalam3277"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+    <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+    <a href="mailto:YOUR_EMAIL_ADDRESS"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
+  <h3>💚 Keep Learning | Keep Building | Keep Growing 🚀</h3>
 </div>
 
 ---
 
-<!-- ACHIEVEMENTS -->
-
-## <img src="https://img.shields.io/badge/ACHIEVEMENTS-FFB86C?style=flat-square"/>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=KishorePonnambalam3277&theme=onestar&no-frame=true&no-bg=true&margin-w=10&row=1&column=6"/>
-
-</div>
-
-### 🏅 Coding Milestones
-
-- LeetCode Rating: **1704** (previously reported)
-- **300+** problems solved on LeetCode (previously reported)
-- Consistent interest in algorithmic problem-solving.
-- Building projects across software development and AI/ML.
-
----
-
-<!-- CURRENT INTERESTS -->
-
-## 🌌 What I'm Exploring
-
-<div align="center">
-
-| Domain | Interest |
-|:---:|:---|
-| 🤖 | Artificial Intelligence & Machine Learning |
-| 🦾 | Robotics |
-| ⛓️ | Blockchain & Web3 |
-| 🔐 | Cybersecurity |
-| ☁️ | Cloud Computing |
-| 💻 | Full Stack Development |
-
-</div>
-
----
-
-<!-- CONNECT -->
-
-## <img src="https://img.shields.io/badge/LET'S%20CONNECT-00BFFF?style=flat-square"/>
-
-<div align="center">
-
-<a href="https://github.com/KishorePonnambalam3277">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<!-- Add your LinkedIn URL when ready -->
-
-</div>
-
----
-
-<div align="center">
-
-### 💚 Keep Learning. Keep Building. Keep Growing.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5A8,50:123D42,100:080B18&height=120&section=footer"/>
+<sub>Note: Replace the three project repository placeholders, LinkedIn URL and email address before publishing. The banner, avatar and footer are decorative concept artwork. GitHub statistics are fetched dynamically and may depend on the external widget services.</sub>
 
 </div>
