@@ -1,11 +1,9 @@
 
 <!-- PROFILE AVATAR -->
 <p align="center">
-  <a href="https://in.pinterest.com/pin/906138387541202761/">
-    <img src="PASTE_DIRECT_PINTEREST_IMAGE_URL_HERE"
-         width="180"
-         alt="Kishore Avatar"/>
-  </a>
+  <img src="programing.jpg"
+       width="180"
+       alt="Kishore Avatar"/>
 </p>
 
 <h1 align="center">Hey there, I'm Kishore Ponnambalam 👋</h1>
